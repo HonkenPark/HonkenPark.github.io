@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0ggvkxbc6kwc1.css","style"]
+:HL["/_next/static/chunks/1tjbn5eanhfm5.css","style"]
 :HL["/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"limevoca","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(ko)","h":112,"c":"$Q2"}]]
-0:{"b":"aWtOMHoz_YonlP4ukidZa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"o7OklXUUBB_7iE725E7Vs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
